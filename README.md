@@ -46,7 +46,7 @@ The dashboard includes key metrics related to:
 
 ## Dashboard Preview
 
-![Inventory and Sales Analytics Dashboard](inventory_and_sales_analytics.xlsx)
+![Inventory and Sales Analytics Dashboard](dashboard_screenshot.png)
 
 ## Key Business Insights
 
